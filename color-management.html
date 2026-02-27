@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Gestión de color para impresión flexográfica. Control técnico de separaciones CMYK, spot colors, curvas y límites de tinta." />
+  <title>Gestión de Color | Flexo Color Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="index.html"><img src="img/logoflexogroup.png" alt="Flexo Color Lab"
+          class="brand-logo"><span></span></a>
+      <button class="hamburger" id="hamburgerBtn"
+        aria-label="Abrir menú"><span></span><span></span><span></span></button>
+      <nav class="menu" id="mainMenu">
+        <a href="index.html">Inicio</a>
+        <a href="color-management.html">Color Management</a>
+        <a href="cliches.html">Clichés</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+      <div class="menu-overlay" id="menuOverlay"></div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero-inner">
+      <div class="container reveal">
+        <p class="kicker">Color Management</p>
+        <h1>Gestión de color para impresión flexográfica</h1>
+        <p>Implemenútamos control técnico para asegurar que el color aprobado sea reproducible en producción real.</p>
+      </div>
+    </section>
+
+    <!-- QUÉ CONTROLAMOS -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-label">Control técnico</p>
+          <h2>Qué controlamos</h2>
+        </div>
+        <div class="grid-3 stagger reveal">
+          <div class="feature-card">
+            <div class="feature-icon cyan">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2" />
+                <path d="M3 9h18" />
+                <path d="M9 21V9" />
+              </svg>
+            </div>
+            <span class="feature-title">Separaciones CMYK</span>
+            <p>Ajuste preciso de canales para máxima fidelidad de color.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon magenta">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
+              </svg>
+            </div>
+            <span class="feature-title">Spot colors</span>
+            <p>Colores especiales calibrados para reproducción exacta.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon yellow">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+              </svg>
+            </div>
+            <span class="feature-title">Curvas y compensaciones</span>
+            <p>Curvas de impresión optimizadas para cada sustrato.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon key">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 20V10" />
+                <path d="M18 20V4" />
+                <path d="M6 20v-4" />
+              </svg>
+            </div>
+            <span class="feature-title">Límites de tinta</span>
+            <p>TAC controlado para evitar saturación y secado deficiente.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon cyan">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 2.1l4 4-4 4" />
+                <path d="M3 12.2v-2a4 4 0 0 1 4-4h12.8M7 21.9l-4-4 4-4" />
+                <path d="M21 11.8v2a4 4 0 0 1-4 4H4.2" />
+              </svg>
+            </div>
+            <span class="feature-title">Consistencia entre máquinas</span>
+            <p>Perfiles unificados para resultado idéntico en cualquier equipo.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon magenta">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <path d="m9 12 2 2 4-4" />
+              </svg>
+            </div>
+            <span class="feature-title">Repetibilidad</span>
+            <p>El mismo resultado, tiraje tras tiraje.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESULTADO (Color Management) -->
+    <section class="section alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-label">Impacto</p>
+          <h2>Resultado para el cliente</h2>
+        </div>
+        <div class="grid-3 stagger reveal">
+          <div class="result-card">
+            <div class="result-icon" style="background:var(--cyan-soft)">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24"
+                stroke="var(--cyan)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                <polyline points="22 4 12 14.01 9 11.01" />
+              </svg>
+            </div>
+            <span class="result-text">Menos reprocesos</span>
+          </div>
+          <div class="result-card">
+            <div class="result-icon" style="background:var(--magenta-soft)">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24"
+                stroke="var(--magenta)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="3" />
+                <path
+                  d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+              </svg>
+            </div>
+            <span class="result-text">Menos ajustes en máquina</span>
+          </div>
+          <div class="result-card">
+            <div class="result-icon" style="background:var(--yellow-soft)">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24"
+                stroke="#c9a800" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+              </svg>
+            </div>
+            <span class="result-text">Mayor estabilidad de producción</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRUEBA DE COLOR -->
+    <section id="prueba-color" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-label">Fase 2: Prueba de Color</p>
+          <h2>Una prueba que predice la producción</h2>
+        </div>
+        <div class="grid-2 reveal" style="max-width:800px;margin:0 auto">
+          <div class="specialty-card">
+            <div class="specialty-icon" style="background:var(--magenta-soft)">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" viewBox="0 0 24 24"
+                stroke="var(--magenta)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 20V10" />
+                <path d="M12 20V4" />
+                <path d="M6 20v-6" />
+              </svg>
+            </div>
+            <h3>Prueba convencional</h3>
+            <p>Visualización genérica sin referencia al sustrato real ni a condiciones de impresión.</p>
+          </div>
+          <div class="specialty-card">
+            <div class="specialty-icon" style="background:var(--cyan-soft)">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" viewBox="0 0 24 24"
+                stroke="var(--cyan)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                <polyline points="22 4 12 14.01 9 11.01" />
+              </svg>
+            </div>
+            <h3>Nuestra prueba</h3>
+            <p>Simulación calibrada por sustrato, con validación de tolerancias y reporte técnico completo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-label">Contenido de la prueba</p>
+          <h2>Qué incluye el reporte</h2>
+        </div>
+        <div class="grid-2 stagger reveal" style="max-width:800px;margin:0 auto">
+          <div class="feature-card">
+            <div class="feature-icon cyan">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2" />
+                <polyline points="16 7 12 3 8 7" />
+              </svg>
+            </div>
+            <span class="feature-title">Simulación por sustrato</span>
+            <p>Reproducción que considera las características específicas del material de impresión.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon magenta">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <path d="m9 12 2 2 4-4" />
+              </svg>
+            </div>
+            <span class="feature-title">Validación de color objetivo</span>
+            <p>Medición y comparación contra el estándar de referencia del cliente.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon yellow">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z" />
+                <path d="M12 6v6l4 2" />
+              </svg>
+            </div>
+            <span class="feature-title">Aprobación por tolerancias</span>
+            <p>Criterio técnico basado en Delta E y estándares de la industria.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon key">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+                <line x1="16" y1="13" x2="8" y2="13" />
+                <line x1="16" y1="17" x2="8" y2="17" />
+              </svg>
+            </div>
+            <span class="feature-title">Reporte técnico</span>
+            <p>Documenútación con datos de medición, gráficos y recomenúdaciones.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPOT / PANTONE -->
+    <section id="spot-pantone" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-label">Fase 3: Spot / Pantone</p>
+          <h2>Igualación precisa de colores especiales</h2>
+          <p style="margin-top:1rem;color:var(--muted)">Controlamos la reproducción de colores de marca para mantener
+            consistencia visual en todos los tirajes.</p>
+        </div>
+        <div class="grid-3 stagger reveal">
+          <div class="feature-card">
+            <div class="feature-icon cyan">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7S2 12 2 12z" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+            </div>
+            <span class="feature-title">Medición por tolerancias</span>
+            <p>Evaluación precisa con espectrofotómetro y criterio Delta E.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon magenta">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+              </svg>
+            </div>
+            <span class="feature-title">Ajuste de separaciones</span>
+            <p>Optimización de canales para lograr la fórmula de color exacta.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon yellow">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <path d="m9 12 2 2 4-4" />
+              </svg>
+            </div>
+            <span class="feature-title">Validación antes de impresión</span>
+            <p>Verificación técnica para garantizar el resultado en máquina.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-inner reveal">
+          <h2>¿Necesitas control de color en tu producción?</h2>
+          <p>Evaluamos tu flujo de trabajo y proponemos mejoras medibles.</p>
+          <a class="button primary" href="contacto.html">Solicitar evaluación técnica</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand"><img src="img/logoflexogroup.png" alt="Flexo Color Lab"
+              class="brand-logo"><span></span></div>
+          <p class="footer-tagline">Somos especialistas en reproducir el color correctamente en producción.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Servicios</h4>
+          <a href="color-management.html">Color Management</a>
+          <a href="cliches.html">Clichés</a>
+          <a href="nosotros.html">Nosotros</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <a href="contacto.html">Solicitar evaluación</a>
+          <a href="https://wa.me/5490000000000" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Flexo Group Digital. Todos los derechos reservados.</span>
+        <span>Controlamos el color antes de imprimir.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>`r`n
+  <script src="js/script.js"></script>
+</body>
+
+</html>
